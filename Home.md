@@ -1,5 +1,5 @@
 
-<img width="850" height="100" src="https://i.postimg.cc/R0jxnk6n/Sin-t-tulo-2.jpg" alt="Vue logo">
+<img width="850" height="400" src="https://i.postimg.cc/R0jxnk6n/Sin-t-tulo-2.jpg" alt="Vue logo">
 
 
 <p align="center"><a href="https://vuejs.org" target="_blank" rel="noopener noreferrer"><img width="100" src="https://vuejs.org/images/logo.png" alt="Vue logo"></a></p>
