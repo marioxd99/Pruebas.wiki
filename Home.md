@@ -1,1 +1,1 @@
-![AS]([tituloV2.png](https://postimg.cc/sBWKHMp6))
+[tituloV2.png](https://postimg.cc/sBWKHMp6)
